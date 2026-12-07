@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://www.farmec.ro](https://www.farmec.ro) |
 | Careers | [https://www.farmec.ro/compania/cariere/](https://www.farmec.ro/compania/cariere/) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-06T14:53:05.983Z_
+_Generated: 2026-12-07T17:54:00.071Z_
 
 ### Inginer Mecanic
 
