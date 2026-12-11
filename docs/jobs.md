@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://www.farmec.ro](https://www.farmec.ro) |
 | Careers | [https://www.farmec.ro/compania/cariere/](https://www.farmec.ro/compania/cariere/) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (5)
+## Current Job Listings (6)
 
-_Generated: 2026-12-10T21:38:08.282Z_
+_Generated: 2026-12-11T22:39:54.012Z_
 
 ### Inginer Mecanic
 
@@ -31,6 +31,12 @@ _Generated: 2026-12-10T21:38:08.282Z_
 ### Agent de livrare – București
 
 - **URL:** [https://www.farmec.ro/compania/cariere/agent-de-livrare-bucuresti/](https://www.farmec.ro/compania/cariere/agent-de-livrare-bucuresti/)
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### Operator chimist -Cluj-Napoca
+
+- **URL:** [https://www.farmec.ro/compania/cariere/operator-chimist-cluj-napoca/](https://www.farmec.ro/compania/cariere/operator-chimist-cluj-napoca/)
 - **Location:** Cluj-Napoca
 - **Status:** scraped
 
