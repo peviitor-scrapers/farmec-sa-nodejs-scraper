@@ -10,17 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://www.farmec.ro](https://www.farmec.ro) |
 | Careers | [https://www.farmec.ro/compania/cariere/](https://www.farmec.ro/compania/cariere/) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-14 |
 
-## Current Job Listings (6)
+## Current Job Listings (4)
 
-_Generated: 2026-12-13T20:37:05.645Z_
-
-### Inginer Mecanic
-
-- **URL:** [https://www.farmec.ro/compania/cariere/inginer-mecanic/](https://www.farmec.ro/compania/cariere/inginer-mecanic/)
-- **Location:** Cluj-Napoca
-- **Status:** scraped
+_Generated: 2026-12-14T23:54:32.560Z_
 
 ### Manipulant marfa-București
 
@@ -43,11 +37,5 @@ _Generated: 2026-12-13T20:37:05.645Z_
 ### Gestionar depozit &\#8211; Iași
 
 - **URL:** [https://www.farmec.ro/compania/cariere/gestionar-depozit-iasi/](https://www.farmec.ro/compania/cariere/gestionar-depozit-iasi/)
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Agent vânzări Pitești
-
-- **URL:** [https://www.farmec.ro/compania/cariere/agent-vanzari-pitesti/](https://www.farmec.ro/compania/cariere/agent-vanzari-pitesti/)
 - **Location:** Cluj-Napoca
 - **Status:** scraped
