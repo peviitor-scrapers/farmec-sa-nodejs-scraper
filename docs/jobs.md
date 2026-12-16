@@ -14,7 +14,7 @@
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-16T01:44:36.528Z_
+_Generated: 2026-12-16T16:29:12.563Z_
 
 ### Manipulant marfa-București
 
