@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://www.farmec.ro](https://www.farmec.ro) |
 | Careers | [https://www.farmec.ro/compania/cariere/](https://www.farmec.ro/compania/cariere/) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-21T13:49:41.981Z_
+_Generated: 2026-12-22T13:11:55.500Z_
 
 ### Manipulant marfa-București
 
