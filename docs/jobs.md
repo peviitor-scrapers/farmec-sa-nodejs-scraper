@@ -10,17 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://www.farmec.ro](https://www.farmec.ro) |
 | Careers | [https://www.farmec.ro/compania/cariere/](https://www.farmec.ro/compania/cariere/) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
-## Current Job Listings (4)
+## Current Job Listings (3)
 
-_Generated: 2026-12-22T13:11:55.500Z_
-
-### Manipulant marfa-București
-
-- **URL:** [https://www.farmec.ro/compania/cariere/manipulant-marfa-bucuresti/](https://www.farmec.ro/compania/cariere/manipulant-marfa-bucuresti/)
-- **Location:** Cluj-Napoca
-- **Status:** scraped
+_Generated: 2026-12-23T12:53:07.453Z_
 
 ### Agent de livrare – București
 
