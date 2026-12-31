@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://www.farmec.ro](https://www.farmec.ro) |
 | Careers | [https://www.farmec.ro/compania/cariere/](https://www.farmec.ro/compania/cariere/) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (3)
 
-_Generated: 2026-12-30T13:24:38.068Z_
+_Generated: 2026-12-31T13:40:15.832Z_
 
 ### Agent de livrare – București
 
